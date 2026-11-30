@@ -26,6 +26,11 @@ The projects presented in this portfolio are developed through a combination of 
 
 <h2>👨‍💻 Projects and Hands-on Labs 專題與動手實踐</h2>
 
+[Governance, Risk, and Compliance (GRC) 治理、風險管理與合規]
+- <b>[Post-Incident Cloud Risk Register: Lessons Learned from the Code Spaces Breach](https://github.com/AlmostNeverDone/GRC101) <br/>
+  雲端事件後風險登錄表：Code Spaces 入侵事件的經驗教訓</b>
+<br/>
+<br/>
 
 [SOC Simulator (SOC 情境模擬器)]
 - <b>[Multi-Stage Phishing Attack Chain Investigation Using Splunk](https://github.com/AlmostNeverDone/SOC102) <br/>
