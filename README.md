@@ -166,6 +166,8 @@ The projects presented in this portfolio are developed through a combination of 
 <br/>
 
 [Credential Attacks & Password Security（憑證攻擊與密碼安全）]
+- <b>[Implementing and Testing HTTPS with the Apache Web Server](https://github.com/AlmostNeverDone/NS201) <br/>
+  在 Apache Web Server 上實作與測試 HTTPS</b>
 - <b>[Creating a Certificate Authority for Web Server Security](https://github.com/AlmostNeverDone/NS106) <br/>
   建立用於 Web Server 安全性的憑證授權中心</b>
 - <b>[Certificate Management and Automation with OpenSSL and Bash](https://github.com/AlmostNeverDone/SN104) <br/>
